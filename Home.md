@@ -27,4 +27,7 @@ User inputs student
     </li>
 </ul>
 
+<img src="https://i.imgur.com/cbwSVWZ.png"/>
+<br/>
 <img src="https://i.imgur.com/5YqYM8Y.png"/>
+<br/>
